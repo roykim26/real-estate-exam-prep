@@ -113,3 +113,146 @@ The national portion covers these core domains:
 - Loan application and qualification
 - Closing and settlement procedures
 - Federal regulations (RESPA, TILA, ECOA)
+
+  ### 4. Property Valuation & Market Analysis (~14%)
+- Principles of valuation
+- Sales comparison approach
+- Cost approach
+- Income approach
+
+### 5. Laws of Agency & Fiduciary Duties (~14%)
+- Types of agency relationships
+- Fiduciary responsibilities
+- Disclosure requirements
+- Agency termination
+
+### 6. Disclosures & Consumer Protection (~10%)
+- Property condition disclosures
+- Fair housing laws
+- Lead-based paint disclosure
+- State-specific disclosure requirements
+
+### 7. Real Estate Math & Scenario Analysis (~15%)
+- Commission calculations
+- Prorations and closing statements
+- Area and volume calculations
+- Loan-to-value and debt service
+
+---
+
+## Free Study Resources
+
+### 🌟 AI-Powered Platforms
+
+| Resource | Description | Link |
+|----------|-------------|------|
+| **EstatePass AI** | 31,000+ state-specific questions with AI-powered weak area detection and readiness tracking | [estatepass.ai](https://estatepass.ai) |
+| **PrepScore** | AI exam prep with visual flashcards and spaced repetition | [prepscore.ai](https://prepscore.ai) |
+
+### 📚 Study Guides
+
+| Resource | Description |
+|----------|-------------|
+| [Real Estate Exam Prep (Khan Academy)](https://www.khanacademy.org/) | Free video lessons on real estate fundamentals |
+| [Real Estate Principles (Coursera)](https://www.coursera.org/) | University-level courses on real estate |
+| NAR Study Materials | National Association of Realtors resources |
+
+### 📝 Practice Tests
+
+| Resource | Description |
+|----------|-------------|
+| **EstatePass AI** | Full-length mock exams matching real exam format |
+| State Association Practice Tests | Many state Realtor associations offer free practice exams |
+| Pre-license Course Providers | Most offer sample questions |
+
+### 🎥 Video Resources
+
+| Resource | Description |
+|----------|-------------|
+| YouTube: Real Estate Exam Prep | Free video walkthroughs of exam topics |
+| Course Provider Webinars | Many companies offer free webinars |
+
+---
+
+## Study Strategies
+
+### 📅 Recommended Study Timeline
+
+| Phase | Duration | Focus |
+|-------|----------|-------|
+| **Phase 1: Foundation** | 2-3 weeks | Read through all domain materials |
+| **Phase 2: Practice** | 2-3 weeks | Take practice questions by domain |
+| **Phase 3: Weak Areas** | 1-2 weeks | Focus on lowest-scoring domains |
+| **Phase 4: Mock Exams** | 1 week | Full-length timed practice exams |
+| **Phase 5: Final Review** | 2-3 days | Review flashcards and key formulas |
+
+### 🎯 Study Tips
+
+1. **Start with your state portion** — it's usually smaller and more specific
+2. **Track your weak areas** — don't waste time on what you already know
+3. **Take timed practice exams** — the real exam is a race against the clock
+4. **Use spaced repetition** — review material at increasing intervals
+5. **Study the "why"** — understanding concepts beats memorizing answers
+6. **Join study groups** — Reddit r/realestate and Facebook groups are active
+
+### ⏰ Daily Study Plan (Working Professionals)
+
+| Time | Activity |
+|------|----------|
+| Morning (30 min) | Review flashcards / weak areas |
+| Lunch (20 min) | Practice 10-15 questions |
+| Evening (60 min) | Study new domain / take practice test |
+| Before bed (15 min) | Quick review of day's mistakes |
+
+---
+
+## Common Mistakes to Avoid
+
+### ❌ Mistake 1: Only Memorizing Answers
+**Problem**: The exam rephrases questions. Memorized answers won't help.
+**Solution**: Understand the underlying concept behind each question.
+
+### ❌ Mistake 2: Ignoring State-Specific Content
+**Problem**: Many candidates focus only on national content and fail the state portion.
+**Solution**: Dedicate at least 30% of study time to state laws and regulations.
+
+### ❌ Mistake 3: Not Practicing Under Timed Conditions
+**Problem**: Running out of time on exam day.
+**Solution**: Take at least 3 full-length timed mock exams before test day.
+
+### ❌ Mistake 4: Studying Outdated Materials
+**Problem**: Real estate laws change. Old materials may contain incorrect information.
+
+**Solution**: Use resources updated for the current exam cycle.
+### ❌ Mistake 5: Not Tracking Weak Areas
+**Problem**: Spending equal time on strong and weak topics.
+**Solution**: Use tools that track your performance by domain and prioritize weak areas.
+---
+## Exam Day Tips
+- ✅ Arrive 30 minutes early
+- ✅ Bring two forms of ID
+- ✅ Dress in layers (exam rooms are often cold)
+- ✅ Skip difficult questions and come back to them
+- ✅ Read each question completely before answering
+- ✅ Watch the clock — aim for ~1 minute per question
+- ✅ Don't change answers unless you're sure
+---
+## Contributing
+Contributions are welcome! To add a resource:
+1. Fork this repository
+2. Add your resource to the appropriate section
+3. Submit a pull request with a brief description
+**Guidelines**:
+- Resources must be free or have a meaningful free tier
+- Resources must be current (updated within the last 12 months)
+- No affiliate links or referral codes
+- Include a brief description of what makes the resource valuable
+---
+## License
+This resource guide is provided as-is for educational purposes. We are not affiliated with any state licensing board or exam provider.
+---
+<p align="center">
+  <strong>Ready to start practicing?</strong><br>
+  <a href="https://estatepass.ai">EstatePass AI</a> — 31,000+ state-specific questions • Free to start<br>
+  <a href="https://prepscore.ai">PrepScore</a> — AI prep with visual flashcards & spaced repetition
+</p>
